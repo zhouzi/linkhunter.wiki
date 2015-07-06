@@ -1,1 +1,1 @@
-*Please have a look at the [README.md](https://github.com/Zhouzi/linkhunter/blob/gh-pages/README.md) for a proper introduction to linkhunter and usage.*
+The wiki contains linkhunter's api documentation. For a proper introduction, please have a look at the [README.md](https://github.com/Zhouzi/linkhunter/blob/gh-pages/README.md).
